@@ -1080,7 +1080,7 @@ func validateCreateConversationRequest(req createConversationRequest, app *App) 
 		return "", err
 	}
 	if !inbox.Enabled {
-		return "", envelope.NewError(envelope.InputError, app.i18n.T("globals.messages.disabled"), nil)
+		return "", envelope.NewError(envelope.InputError, app.i18n.T("status.disabledInbox"), nil)
 	}
 
 	switch inbox.Channel {
